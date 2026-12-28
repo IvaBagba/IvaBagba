@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="50" viewBox="0 0 146 50" role="img" aria-labelledby="title">
+  <title id="title">Notebook · Experimentos y calibración</title>
+  <rect x=".5" y=".5" width="145" height="49" rx="7" fill="#161616" stroke="#666661"/>
+  <g transform="translate(11 15)" fill="none" stroke="#FF7D86" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="1" width="15" height="18" rx="2"/><path d="M7 1v18m3-12h5m-5 4h5"/>
+  </g>
+  <text x="38" y="18" fill="#D6D6D0" font-family="system-ui, sans-serif" font-size="10">Ver cuaderno</text>
+  <text x="38" y="36" fill="#F7F7F2" font-family="system-ui, sans-serif" font-size="15" font-weight="650">Notebook</text>
+</svg>

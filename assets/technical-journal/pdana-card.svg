@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="104" viewBox="0 0 600 104" role="img" aria-labelledby="title">
+  <title id="title">P.DANA-5 · Detección de niveles de agua</title>
+  <rect x="1" y="1" width="598" height="102" rx="8" fill="#161616" stroke="#454545"/>
+  <text x="23" y="46" fill="#F7F7F2" font-family="system-ui, sans-serif" font-size="39" font-weight="650">P.DANA-5</text>
+  <text x="25" y="73" fill="#D6D6D0" font-family="system-ui, sans-serif" font-size="21">Detección de niveles de agua</text>
+  <path d="M25 89H66" stroke="#E63946" stroke-width="2"/>
+  <g transform="translate(0 -14)" fill="none" stroke="#E63946" stroke-width="1.5" opacity=".8">
+    <path d="M410 38C440 38 447 52 467 52S496 35 518 35 548 48 568 48"/>
+    <path d="M410 52C440 52 447 66 467 66S496 49 518 49 548 62 568 62"/>
+    <path d="M410 66C440 66 447 80 467 80S496 63 518 63 548 76 568 76"/>
+    <path d="M410 80C440 80 447 94 467 94S496 77 518 77 548 90 568 90"/>
+    <path d="M410 94H568" stroke-dasharray="4 5" opacity=".65"/>
+  </g>
+</svg>

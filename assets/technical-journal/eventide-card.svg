@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="104" viewBox="0 0 600 104" role="img" aria-labelledby="title">
+  <title id="title">Eventide · Gestión de eventos</title>
+  <rect x="1" y="1" width="598" height="102" rx="8" fill="#161616" stroke="#454545"/>
+  <text x="23" y="46" fill="#F7F7F2" font-family="system-ui, sans-serif" font-size="39" font-weight="650">Eventide</text>
+  <text x="25" y="73" fill="#D6D6D0" font-family="system-ui, sans-serif" font-size="21">Gestión de eventos</text>
+  <path d="M25 89H66" stroke="#E63946" stroke-width="2"/>
+  <g transform="translate(0 -14)" fill="none" stroke="#E63946" stroke-width="1.5" opacity=".8">
+    <path d="M410 38C465 38 462 61 509 61H568"/>
+    <path d="M410 52C465 52 462 64 509 64H568"/>
+    <path d="M410 66H568"/>
+    <path d="M410 80C465 80 462 68 509 68H568"/>
+    <path d="M410 94C465 94 462 71 509 71H568"/>
+  </g>
+</svg>
